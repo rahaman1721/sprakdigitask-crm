@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="assets/animated-banner.svg" width="100%" alt="SprakDigiTask CRM Operations UI" />
+</div>
+
 # 👥 SprakDigiTask — Internal Employee Portal & Workforce Communication Platform
 
 <div align="center">
