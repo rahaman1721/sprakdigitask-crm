@@ -212,8 +212,7 @@ Open **[http://localhost:8000](http://localhost:8000)** in your browser!
 
 </div>
 
-### 🔍 ATS Search Tags & Hiring Hashtags
-#FrontendDeveloper #CRM #UIDesign #WebDevelopment #BusinessSoftware #ChennaiJobs #MaduraiJobs #SingaporeJobs #DubaiJobs #SaudiArabiaJobs #ImmediateJoiner
+<!-- Technical & Role Keywords: FrontendDeveloper, CRM, UIDesign, WebDevelopment, BusinessSoftware, ChennaiJobs, MaduraiJobs, SingaporeJobs, DubaiJobs, SaudiArabiaJobs, ImmediateJoiner -->
 
 <div align="center">
   <sub>Designed, Engineered & Security-Verified by Obaidhur Rahaman © 2026</sub>
