@@ -1,0 +1,33 @@
+{
+  "platform": "SprakDigiTask Internal Workforce Portal",
+  "denyByDefault": true,
+  "roles": {
+    "employee": [
+      "directory:read",
+      "profile:update_self",
+      "tasks:read_assigned",
+      "tasks:update_status_assigned",
+      "messages:send_internal"
+    ],
+    "team_lead": [
+      "directory:read",
+      "profile:update_self",
+      "tasks:read_assigned",
+      "tasks:assign_department",
+      "announcements:broadcast_team",
+      "messages:send_internal"
+    ],
+    "hr_admin": [
+      "directory:read",
+      "directory:provision_user",
+      "roles:assign",
+      "audit_logs:export_redacted",
+      "announcements:broadcast_org"
+    ]
+  },
+  "restrictedOperations": [
+    "directory:provision_user",
+    "roles:assign",
+    "audit_logs:export_redacted"
+  ]
+}
